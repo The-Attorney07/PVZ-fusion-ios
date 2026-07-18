@@ -1,0 +1,25 @@
+public enum AutoChessProgress
+{
+	Level1_1 = 0,
+	Level1_2 = 1,
+	Level1_3 = 2,
+	Level1_4 = 3,
+	Level1_5 = 4,
+	Level1_6 = 5,
+	Level1_7 = 6,
+	Level1_8 = 7,
+	Level2_1 = 8,
+	Level2_2 = 9,
+	Level2_3 = 10,
+	Level2_4 = 11,
+	Level2_5 = 12,
+	Level2_6 = 13,
+	Level2_7 = 14,
+	Level3_1 = 15,
+	Level3_2 = 16,
+	Level3_3 = 17,
+	Level3_4 = 18,
+	Level3_5 = 19,
+	Level3_6 = 20,
+	Level3_7 = 21
+}

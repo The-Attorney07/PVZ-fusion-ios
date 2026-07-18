@@ -1,0 +1,64 @@
+﻿{
+    "level": 1305,
+    "sceneType": 22,
+    "maxWave": 15,
+    "zombiesToAppear": [
+        0,
+        2,
+        12,
+        17,
+        71
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1026,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 24,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1303,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 1,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        19,
+        19,
+        8,
+        1305
+    ],
+    "convay": true,
+    "convayTimer": 4.0,
+    "gloveCD": 5.0,
+    "tips": "Feed Sea-shrooms to Jelly-shrooms to instantly summon a Browncoat!\nHypnotized zombies can stop Hydrofowls."
+}

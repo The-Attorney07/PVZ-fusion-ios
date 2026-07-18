@@ -1,0 +1,85 @@
+﻿{
+    "level": 1244,
+    "sceneType": 3,
+    "maxWave": 21,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        17,
+        25,
+        26,
+        27,
+        29,
+        52,
+        124
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 12,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 5,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        2,
+        2,
+        2,
+        2,
+        1244,
+        1244,
+        254,
+        1091,
+        1103,
+        1103,
+        12
+    ],
+    "convay": true,
+    "convayTimer": 4.5,
+    "gloveCD": 0.0,
+    "tips": "The Glove in this level has no CD.\nCherry Drone attacks every 15s, perfect for clean-ups!\nChip away the HP of bulkier zombies with the on-fusion explosion of Cherry Drones!",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 20.0,
+    "firstWaveCountdown": 15.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

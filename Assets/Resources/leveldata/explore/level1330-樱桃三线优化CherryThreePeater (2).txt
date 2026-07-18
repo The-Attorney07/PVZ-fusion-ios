@@ -1,0 +1,108 @@
+﻿{
+    "level": 1330,
+    "sceneType": 2,
+    "maxWave": 30,
+    "zombiesToAppear": [
+        4,
+        13,
+        9,
+        107,
+        14,
+        104,
+        103,
+        38,
+        39
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1330,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1052,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1003,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1052,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1003,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1330,
+            "theColumn": 0,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1005,
+        2,
+        1008,
+        1330,
+        1179,
+        12,
+        1003,
+        3,
+        1030
+    ],
+    "convay": true,
+    "convayTimer": 5.0,
+    "gloveCD": 8.0,
+    "tips": "Cherry-spreaders shoot half-ripe cherries that explode after 6s.\n\tThe more cherry-type damage the zombie takes during this time, the more damage the explosion deals.",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 10.0,
+    "firstWaveCountdown": 15.0
+}

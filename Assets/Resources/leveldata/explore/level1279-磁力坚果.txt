@@ -1,0 +1,106 @@
+﻿{
+    "level": 1279,
+    "sceneType": 7,
+    "maxWave": 30,
+    "zombiesToAppear": [
+        4,
+        33,
+        111,
+        61,
+        2,
+        9,
+        21,
+        38,
+        109
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1279,
+            "theColumn": 7,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1279,
+            "theColumn": 7,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1008,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1105,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1254,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1182,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1150,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1150,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 25,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 25,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1320,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1052,
+            "theColumn": 5,
+            "theRow": 1
+        }
+    ],
+    "usePlant": [
+        1030,
+        1030,
+        1030,
+        1030,
+        2,
+        3,
+        25,
+        10,
+        16,
+        254,
+        1046
+    ],
+    "convay": true,
+    "convayTimer": 7.5,
+    "gloveCD": 3,
+    "tips": "Rings of Ice and Fire! Mag-nut can store up to 100 projectiles at once!\nDid you know? Attracted projectiles are released after passing through Torchwoods!\nDon't forget about Football Gatling! We recommend playing Gold Magnet's level first!",
+    "theSun": 500
+}

@@ -1,0 +1,92 @@
+﻿{
+    "level": 1274,
+    "sceneType": 7,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        25,
+        28,
+        29,
+        35,
+        124
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1274,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1200,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1274,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1146,
+            "theColumn": 7,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1146,
+            "theColumn": 7,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1273,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1273,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1274,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1200,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1274,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1072,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1072,
+            "theColumn": 6,
+            "theRow": 1
+        }
+    ],
+    "usePlant": [
+        22,
+        1273,
+        31,
+        25
+    ],
+    "convay": false,
+    "convayTimer": 5,
+    "gloveCD": 10.0,
+    "tips": "Cherry-shrooms can blow up all kinds of zombies!\nTry to manually keep 'em blasting with Scareless Pumpkin!",
+    "theSun": 150,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 15.0
+}

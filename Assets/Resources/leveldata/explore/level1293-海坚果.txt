@@ -1,0 +1,151 @@
+﻿{
+    "level": 1293,
+    "sceneType": 22,
+    "maxWave": 12,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        17,
+        19,
+        27,
+        113
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 1,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        19,
+        19,
+        19,
+        1086
+    ],
+    "convay": true,
+    "convayTimer": 8,
+    "gloveCD": 1.5,
+    "tips": "Sea-nuts take time to grow and roll away when fully grown.\nTip: You can move a rolling Sea-nut with the Glove!\nUse Wall-nut-colored Lily Pad to periodically spawn Wall-nuts for you and turn these into Sea-nuts!"
+}

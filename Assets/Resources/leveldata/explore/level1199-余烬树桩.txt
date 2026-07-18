@@ -1,0 +1,75 @@
+﻿{
+    "level": 1199,
+    "sceneType": 6,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        8,
+        21,
+        24,
+        30,
+        33,
+        50,
+        52,
+        72,
+        114,
+        109
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 6,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 6,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        16,
+        1236,
+        18,
+        18,
+        18,
+        11,
+        1161,
+        14
+    ],
+    "convay": true,
+    "convayTimer": 4.5,
+    "gloveCD": 10,
+    "firstWaveCountdown": 20,
+    "tips": "Doomwood ignites lower-level fire peas and applies Irradiated to zombies.\nProjectiles lit by Doomwood deal splash damage that ignores Type 2 armor.\nDoom-nuts heal when zombies with the Irradiated debuff are killed nearby."
+}

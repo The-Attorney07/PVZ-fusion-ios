@@ -1,0 +1,51 @@
+﻿{
+    "level": 1349,
+    "sceneType": 7,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        1,
+        2,
+        3,
+        103,
+        4,
+        23,
+        32,
+        55,
+        62,
+        128,
+        49
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1349,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1349,
+            "theColumn": 0,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        24,
+        1260,
+        6,
+        1221,
+        1234,
+        24,
+        1260
+    ],
+    "convay": true,
+    "convayTimer": 4.0,
+    "gloveCD": 5.0,
+    "tips": "Puff-kins slowly regenerate HP!\nThey can absorb damage for the plant inside when their HP exceed 2700.\nUse Pumpkin on a Puff-kin to instantly restore it to full health!",
+    "theSun": 200,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 0.0,
+    "firstWaveCountdown": 25.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

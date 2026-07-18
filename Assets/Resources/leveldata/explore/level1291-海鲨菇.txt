@@ -1,0 +1,52 @@
+﻿{
+    "level": 1291,
+    "sceneType": 22,
+    "maxWave": 15,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        11,
+        12,
+        13,
+        14,
+        19
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1291,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1175,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1159,
+            "theColumn": 0,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        1302,
+        1302,
+        7,
+        15,
+        15,
+        19,
+        25,
+        244,
+        1291
+    ],
+    "convay": true,
+    "convayTimer": 5.0,
+    "gloveCD": 3.0,
+    "tips": "Feed Sea-shrooms to Shark-shrooms to make them temporarily gain a full-lane range!\n\tShark-shrooms further knock back zombies that have just been knocked back by Kraken-shrooms!"
+}

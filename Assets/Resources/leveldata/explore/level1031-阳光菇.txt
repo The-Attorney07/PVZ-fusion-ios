@@ -1,0 +1,88 @@
+﻿{
+    "level": 1031,
+    "sceneType": 7,
+    "maxWave": 30,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        9,
+        64,
+        115,
+        124
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1031,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1031,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1031,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1195,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1031,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1031,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1031,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1195,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1195,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1195,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1195,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1195,
+            "theColumn": 0,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        230,
+        231,
+        232,
+        20
+    ],
+    "firstWaveCountdown": 20,
+    "convay": false,
+    "convayTimer": 5,
+    "gloveCD": 10.0,
+    "theSun": 300,
+    "tips": "Breaking!\nAfter extended exposure to Lumos radiation, this is what happened to Sun-shrooms...\nTip: Try feeding the \"mutated\" Sun-shrooms to the zombies."
+}

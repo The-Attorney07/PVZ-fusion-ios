@@ -1,0 +1,77 @@
+﻿{
+    "level": 1389,
+    "sceneType": 1,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        3,
+        4,
+        1,
+        5,
+        6,
+        50,
+        64,
+        52,
+        9,
+        8
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1347,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1295,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1298,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1347,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 18,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1295,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1347,
+            "theColumn": 1,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1389,
+        3,
+        0,
+        7,
+        239,
+        14,
+        239,
+        1347
+    ],
+    "convay": true,
+    "convayTimer": 5.0,
+    "gloveCD": 10.0,
+    "tips": "Blowtorch-shroom does not attack proactively but burns\nabsorbed peas and releases fire forward.\nIt deals the same amount of damage to zombies in the 4-tile range\nas the burned peas with each burst capped at 300 damage.",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 1.0,
+    "nextWaveInterval": 0.0,
+    "firstWaveCountdown": 0.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

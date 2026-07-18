@@ -1,0 +1,54 @@
+﻿{
+    "level": 1205,
+    "sceneType": 1,
+    "maxWave": 21,
+    "zombiesToAppear": [
+        15,
+        16,
+        18,
+        21,
+        35,
+        38,
+        39,
+        40,
+        52,
+        106,
+        109,
+        118
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1157,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1205,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 1,
+            "theRow": 2
+        }
+    ],
+    "usePlant": [
+        8,
+        24,
+        239,
+        1052,
+        1154,
+        1154,
+        1205
+    ],
+    "convay": true,
+    "convayTimer": 5.5,
+    "gloveCD": 0.0,
+    "tips": "Hypno Pumpkins can hold a hypnotized zombie in place.\nHave them keep strong hypnotized zombies to fight for you.",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 0.0,
+    "firstWaveCountdown": 0.0
+}

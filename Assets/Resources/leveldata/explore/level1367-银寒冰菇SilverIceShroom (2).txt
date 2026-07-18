@@ -1,0 +1,116 @@
+﻿{
+    "level": 1367,
+    "sceneType": 4,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        5,
+        21,
+        35,
+        52,
+        126
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1116,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1116,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1116,
+            "theColumn": 0,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1367,
+        1368,
+        1116,
+        1145,
+        1140,
+        1140,
+        1140,
+        1140,
+        1136,
+        1136,
+        1136
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 10.0,
+    "tips": "Golden Ice-shroom launches Ice Spikes and can lower Cryo caps!\nGroup up zombies with Garlics and freeze them up!",
+    "theSun": 500,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 0.0,
+    "firstWaveCountdown": 0.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

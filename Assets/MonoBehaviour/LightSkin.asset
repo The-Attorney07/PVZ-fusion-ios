@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 704679457, guid: b4ee980cf5e137f601bacb93d73f33c0, type: 3}
+  m_Name: LightSkin
+  m_EditorClassIdentifier:
+  m_font: {fileID: 11400000, guid: 980cfdc30fd31104ea1778d47fa7792f, type: 2}
+  m_fontSize: 14
+  m_rowHeight: 30
+  m_rowSpacing: 8
+  m_windowColor: {r: 0.9338235, g: 0.9338235, b: 0.9338235, a: 1}
+  m_filesListColor: {r: 1, g: 1, b: 1, a: 1}
+  m_filesVerticalSeparatorColor: {r: 0.6397059, g: 0.6397059, b: 0.6397059, a: 1}
+  m_titleBackgroundColor: {r: 0.30882353, g: 0.30882353, b: 0.30882353, a: 1}
+  m_titleTextColor: {r: 1, g: 1, b: 1, a: 1}
+  m_windowResizeGizmoColor: {r: 0.5294118, g: 0.5294118, b: 0.5294118, a: 1}
+  m_headerButtonsColor: {r: 1, g: 1, b: 1, a: 1}
+  m_windowResizeGizmo: {fileID: 21300000, guid: 1da7a0032f78b9a4491e00f3d6136f9f, type: 2}
+  m_headerBackButton: {fileID: 21300000, guid: 91b9fe0e9baf9604ba6eed8c48ddf05e, type: 2}
+  m_headerForwardButton: {fileID: 21300000, guid: 91b9fe0e9baf9604ba6eed8c48ddf05e, type: 2}
+  m_headerUpButton: {fileID: 21300000, guid: 91b9fe0e9baf9604ba6eed8c48ddf05e, type: 2}
+  m_headerContextMenuButton: {fileID: 21300000, guid: d49082ab7d3ab5c408da757e8db0c6eb, type: 2}
+  m_inputFieldNormalBackgroundColor: {r: 1, g: 1, b: 1, a: 1}
+  m_inputFieldInvalidBackgroundColor: {r: 1, g: 0.39215687, b: 0.39215687, a: 1}
+  m_inputFieldTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_inputFieldPlaceholderTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 0.5}
+  m_inputFieldSelectedTextColor: {r: 0.65882355, g: 0.80784315, b: 1, a: 0.7529412}
+  m_inputFieldCaretColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_inputFieldBackground: {fileID: 21300000, guid: 10975f9d4bc0dc547a78f77f7f763a34, type: 2}
+  m_buttonColor: {r: 1, g: 1, b: 1, a: 1}
+  m_buttonTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_buttonBackground: {fileID: 21300000, guid: 39e3af11e08990b4fbfea301c4c55886, type: 2}
+  m_dropdownColor: {r: 1, g: 1, b: 1, a: 1}
+  m_dropdownTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_dropdownArrowColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_dropdownCheckmarkColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_dropdownBackground: {fileID: 21300000, guid: 39e3af11e08990b4fbfea301c4c55886, type: 2}
+  m_dropdownArrow: {fileID: 21300000, guid: dba7f3aa8dbc9d64997a655f0ee61a90, type: 2}
+  m_dropdownCheckmark: {fileID: 21300000, guid: a41a3ceace56750458987efcdb6d1eb3, type: 2}
+  m_toggleColor: {r: 1, g: 1, b: 1, a: 1}
+  m_toggleTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_toggleCheckmarkColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_toggleBackground: {fileID: 21300000, guid: 10975f9d4bc0dc547a78f77f7f763a34, type: 2}
+  m_toggleCheckmark: {fileID: 21300000, guid: a41a3ceace56750458987efcdb6d1eb3, type: 2}
+  m_scrollbarBackgroundColor: {r: 0.9191176, g: 0.9191176, b: 0.9191176, a: 1}
+  m_scrollbarColor: {r: 0.7647059, g: 0.7647059, b: 0.7647059, a: 1}
+  m_fileHeight: 30
+  m_fileIconsPadding: 6
+  m_fileNormalBackgroundColor: {r: 1, g: 1, b: 1, a: 0}
+  m_fileAlternatingBackgroundColor: {r: 1, g: 1, b: 1, a: 0}
+  m_fileHoveredBackgroundColor: {r: 0.8980392, g: 0.9529412, b: 1, a: 1}
+  m_fileSelectedBackgroundColor: {r: 0.7058824, g: 0.8666667, b: 1, a: 1}
+  m_fileNormalTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_fileSelectedTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_folderIcon: {fileID: 21300000, guid: 8110a36b404a2034baec93e60a06bb91, type: 2}
+  m_driveIcon: {fileID: 21300000, guid: f7ea1510f60cd0c419913e7daf11fb7d, type: 2}
+  m_defaultFileIcon: {fileID: 21300000, guid: db4d75228e53696478f9d0bfcef170ef, type: 2}
+  m_filetypeIcons:
+  - extension: .txt
+    icon: {fileID: 21300000, guid: 7058be8f5baacc642bd5cebf41d0f403, type: 2}
+  - extension: .doc
+    icon: {fileID: 21300000, guid: 7058be8f5baacc642bd5cebf41d0f403, type: 2}
+  - extension: .docx
+    icon: {fileID: 21300000, guid: 7058be8f5baacc642bd5cebf41d0f403, type: 2}
+  - extension: .xml
+    icon: {fileID: 21300000, guid: 7058be8f5baacc642bd5cebf41d0f403, type: 2}
+  - extension: .json
+    icon: {fileID: 21300000, guid: 7058be8f5baacc642bd5cebf41d0f403, type: 2}
+  - extension: .rtf
+    icon: {fileID: 21300000, guid: 7058be8f5baacc642bd5cebf41d0f403, type: 2}
+  - extension: .pdf
+    icon: {fileID: 21300000, guid: 3dbeeff4f8eac194f8e3b1ab8b9d2243, type: 2}
+  - extension: .jpg
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .jpeg
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .png
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .gif
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .bmp
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .psd
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .tif
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .tiff
+    icon: {fileID: 21300000, guid: 76c11e9bef2b9204ca60b131307aeff1, type: 2}
+  - extension: .mp4
+    icon: {fileID: 21300000, guid: be84eeb7002479b4eb5552a40deca454, type: 2}
+  - extension: .mkv
+    icon: {fileID: 21300000, guid: be84eeb7002479b4eb5552a40deca454, type: 2}
+  - extension: .mov
+    icon: {fileID: 21300000, guid: be84eeb7002479b4eb5552a40deca454, type: 2}
+  - extension: .avi
+    icon: {fileID: 21300000, guid: be84eeb7002479b4eb5552a40deca454, type: 2}
+  - extension: .flv
+    icon: {fileID: 21300000, guid: be84eeb7002479b4eb5552a40deca454, type: 2}
+  - extension: .webm
+    icon: {fileID: 21300000, guid: be84eeb7002479b4eb5552a40deca454, type: 2}
+  - extension: .wmv
+    icon: {fileID: 21300000, guid: be84eeb7002479b4eb5552a40deca454, type: 2}
+  - extension: .mp3
+    icon: {fileID: 21300000, guid: 36d5189fd97748043992648114039fae, type: 2}
+  - extension: .wav
+    icon: {fileID: 21300000, guid: 36d5189fd97748043992648114039fae, type: 2}
+  - extension: .aac
+    icon: {fileID: 21300000, guid: 36d5189fd97748043992648114039fae, type: 2}
+  - extension: .m4a
+    icon: {fileID: 21300000, guid: 36d5189fd97748043992648114039fae, type: 2}
+  - extension: .ogg
+    icon: {fileID: 21300000, guid: 36d5189fd97748043992648114039fae, type: 2}
+  - extension: .wma
+    icon: {fileID: 21300000, guid: 36d5189fd97748043992648114039fae, type: 2}
+  - extension: .flac
+    icon: {fileID: 21300000, guid: 36d5189fd97748043992648114039fae, type: 2}
+  - extension: .zip
+    icon: {fileID: 21300000, guid: 50445c771dc2abd429bcfbac1a175302, type: 2}
+  - extension: .rar
+    icon: {fileID: 21300000, guid: 50445c771dc2abd429bcfbac1a175302, type: 2}
+  - extension: .7z
+    icon: {fileID: 21300000, guid: 50445c771dc2abd429bcfbac1a175302, type: 2}
+  - extension: .gz
+    icon: {fileID: 21300000, guid: 50445c771dc2abd429bcfbac1a175302, type: 2}
+  - extension: .exe
+    icon: {fileID: 21300000, guid: d222e8df03da59143b1e78bb7d5c4084, type: 2}
+  m_fileMultiSelectionToggleOffIcon: {fileID: 21300000, guid: d5ddd4db1b723d6498ee38b75b025625, type: 2}
+  m_fileMultiSelectionToggleOnIcon: {fileID: 21300000, guid: 44500a800af8af04ba161e69fb6f59c1, type: 2}
+  m_contextMenuBackgroundColor: {r: 0.955, g: 0.955, b: 0.955, a: 1}
+  m_contextMenuTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_contextMenuSeparatorColor: {r: 0.6397059, g: 0.6397059, b: 0.6397059, a: 1}
+  m_popupPanelsBackgroundColor: {r: 0.955, g: 0.955, b: 0.955, a: 1}
+  m_popupPanelsTextColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_popupPanelsBackground: {fileID: 21300000, guid: 85910cd790afa184b8da7e52abaee117, type: 2}

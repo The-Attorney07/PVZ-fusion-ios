@@ -1,0 +1,108 @@
+﻿{
+    "level": 1323,
+    "sceneType": 24,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        25,
+        29,
+        32,
+        34,
+        66,
+        68
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 3,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 6,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1255,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 30,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1256,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1255,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 30,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 6,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1323,
+        1323,
+        1323,
+        1323,
+        3,
+        3,
+        1256,
+        1256,
+        1256,
+        1256,
+        254
+    ],
+    "convay": false,
+    "convayTimer": 5.0,
+    "gloveCD": 2.0,
+    "tips": "This level is a puzzler and the Glove has massively reduced CD.\n   All zombies in this level except Browncoats can be tricked into the pond, where they'll drown.\nPlant the pre-selected plants at critical spots to drive the zombies into the pond!\nTip: Zombies change lanes and become Poisoned after biting Stinky Pumpkin.",
+    "theSun": 2000,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 10.0,
+    "firstWaveCountdown": 20.0
+}

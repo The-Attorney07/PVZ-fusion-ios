@@ -1,0 +1,204 @@
+﻿{
+    "level": 1198,
+    "sceneType": 12,
+    "maxWave": 23,
+    "zombiesToAppear": [
+        0,
+        18,
+        38,
+        2,
+        32,
+        33,
+        16
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1311,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1311,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1311,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1311,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1311,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1311,
+            "theColumn": 3,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 2,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1198,
+        1198,
+        1198,
+        1198,
+        1198,
+        1198,
+        1095,
+        3,
+        3,
+        1102,
+        1242
+    ],
+    "convay": false,
+    "convayTimer": 20251018,
+    "gloveCD": 20.0,
+    "theSun": 8000,
+    "tips": "WARNING: The Glove in this level has double CD! Use it wisely!\n<i>Bonus Challenge 1: Can you save all of your Sunflowers?\nBonus Challenge 2: Can you beat the level without using Starpick?</i>\n\n\n\n\n\n\n<size=23>Spicy Starfruit explodes like a Jalapeno and releases 25 spicy stars!\nTry collecting the spicy stars with Starblovers by planting Spicy Starfruits near them!</size>\nTip: Jalapeno insta-kills all Zombonis!\n\n\n\n\n\n\n\n\n\n"
+}

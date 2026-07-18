@@ -1,0 +1,68 @@
+﻿{
+    "level": 1173,
+    "sceneType": 1,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        70,
+        10,
+        102,
+        114,
+        126,
+        127,
+        111,
+        0,
+        100,
+        101,
+        108
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1046,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1046,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1046,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1046,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1046,
+            "theColumn": 0,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1173,
+        10,
+        16,
+        10,
+        16,
+        10,
+        16,
+        10,
+        16,
+        1046
+    ],
+    "convay": true,
+    "convayTimer": 5.0,
+    "gloveCD": 20.0,
+    "tips": "Spicicle is great for both defense and offense.\nUse its abilities and on-fusion effects wisely to win!",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 0.0,
+    "firstWaveCountdown": 0.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

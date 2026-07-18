@@ -1,0 +1,31 @@
+﻿{
+    "level": 1191,
+    "sceneType": 7,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        3,
+        16,
+        26,
+        25,
+        4
+    ],
+    "prePlant": [],
+    "usePlant": [
+        1191,
+        1191,
+        1191,
+        1191,
+        22,
+        3,
+        10,
+        17,
+        1102,
+        1102
+    ],
+    "convay": true,
+    "convayTimer": 5,
+    "gloveCD": 0,
+    "tips": "Did you know? Doom Cacti are invincible when doing their Ultimate move!\nAlso their Ultimate moves shoot more projectiles in Slow Mode!"
+}

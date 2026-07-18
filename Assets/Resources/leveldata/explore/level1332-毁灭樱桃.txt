@@ -1,0 +1,33 @@
+﻿{
+    "level": 1332,
+    "sceneType": 7,
+    "maxWave": 31,
+    "zombiesToAppear": [
+        64,
+        124,
+        61,
+        38,
+        10,
+        52
+    ],
+    "prePlant": [],
+    "usePlant": [
+        1276,
+        1276,
+        11,
+        11,
+        11,
+        1332,
+        1332,
+        2,
+        2,
+        2,
+        1179
+    ],
+    "convay": true,
+    "convayTimer": 4.5,
+    "gloveCD": 0,
+    "tips": "Black Cherry's Doom-shroom blast deals 300 more damage\nfor each zombie caught in the initial Cherry Bomb explosion.\nTry fusing it in a zombie crowd!",
+    "nextWaveInterval": 3,
+    "firstWaveCountdown": 0.1
+}

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1357922732, guid: aacef1ceba662d74a203c134fe7594c3, type: 3}
+  m_Name: Flower
+  m_EditorClassIdentifier:
+  m_DefaultSprite: {fileID: 21300000, guid: de7dda40ae99aa64fb6429c5ad413106, type: 2}
+  m_DefaultGameObject: {fileID: 0}
+  m_DefaultColliderType: 0
+  m_TilingRules:
+  - m_Id: 0
+    m_Sprites:
+    - {fileID: 21300000, guid: de7dda40ae99aa64fb6429c5ad413106, type: 2}
+    - {fileID: 21300000, guid: a41f1dfa024784149b25346900905990, type: 2}
+    - {fileID: 21300000, guid: 2d322e5f022556b4a8b9b22b2190fcf6, type: 2}
+    - {fileID: 21300000, guid: df0ff428e39e0d144a4bf935d9a1f8c2, type: 2}
+    m_GameObject: {fileID: 0}
+    m_MinAnimationSpeed: 1
+    m_MaxAnimationSpeed: 1
+    m_PerlinScale: 0.5
+    m_Output: 1
+    m_ColliderType: 0
+    m_RandomTransform: 2
+    m_Neighbors:
+    m_NeighborPositions:
+    - {x: -1, y: 1, z: 0}
+    - {x: 0, y: 1, z: 0}
+    - {x: 1, y: 1, z: 0}
+    - {x: -1, y: 0, z: 0}
+    - {x: 1, y: 0, z: 0}
+    - {x: -1, y: -1, z: 0}
+    - {x: 0, y: -1, z: 0}
+    - {x: 1, y: -1, z: 0}
+    m_RuleTransform: 0

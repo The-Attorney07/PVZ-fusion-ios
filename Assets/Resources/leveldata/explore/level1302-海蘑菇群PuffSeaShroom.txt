@@ -1,0 +1,89 @@
+﻿{
+    "level": 1302,
+    "sceneType": 22,
+    "maxWave": 15,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        11,
+        12,
+        13,
+        17,
+        71
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1302,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1291,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1294,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1297,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1305,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1302,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1303,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1334,
+            "theColumn": 5,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        6,
+        245,
+        19,
+        1302,
+        1302,
+        1302
+    ],
+    "convay": true,
+    "convayTimer": 6.0,
+    "gloveCD": 0.0,
+    "tips": "The Glove in this level has no CD.\nMinnow-shroom automatically feeds the plant directly in front with a Sea-shroom\nevery 15s and if unsuccessful, drops a Sea-shroom seed packet instead.",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 10.0
+}

@@ -1,0 +1,64 @@
+﻿{
+    "level": 1263,
+    "sceneType": 4,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        15,
+        55,
+        68,
+        103,
+        109,
+        111
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1263,
+            "theColumn": 6,
+            "theRow": 2
+        }
+    ],
+    "usePlant": [
+        27,
+        1114,
+        1203,
+        1203,
+        1121
+    ],
+    "convay": false,
+    "convayTimer": 0,
+    "gloveCD": 10,
+    "tips": "Butter-nut can shut the zombies up.\nBecause it's indeed very tasty.",
+    "theSun": 400
+}

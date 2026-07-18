@@ -1,0 +1,222 @@
+﻿{
+    "level": 1187,
+    "sceneType": 12,
+    "maxWave": 30,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        16,
+        18,
+        21,
+        39,
+        69,
+        70,
+        109,
+        114
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1187,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1187,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1187,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1187,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1187,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1187,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 3,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 4,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        1136,
+        1161,
+        1161,
+        1052,
+        1150,
+        1132,
+        1132,
+        1266,
+        1266,
+        254,
+        1214
+    ],
+    "convay": false,
+    "convayTimer": 20251191718,
+    "gloveCD": 5,
+    "nextWaveInterval": 45,
+    "firstWaveCountdown": 20,
+    "theSun": 1000,
+    "zombieHealthMultiplier": 1,
+    "zombieSpeedAdder": 1,
+    "tips": "N.B.: The Glove has reduced CD in this level!\nMake sure you are familiar with Gold Magnet's mechanic before attempting this level!\n<i>Oh! Shiny!</i>\n\n\n\n\n\n\n\n<size=22>Golden Sunflower burns money to produce extreme amounts of Sun for you!\nYou just need to use Coffee Bean on a Golden Sunflower to retrieve them...</size>\n<size=16>Tip: Titan Pea Turret has amazing synergy with Gold Magnet!</size>\n\n\n\n\n\n\n\n\n\n\n"
+}

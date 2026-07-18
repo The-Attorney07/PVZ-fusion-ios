@@ -1,0 +1,345 @@
+﻿{
+    "level": 1197,
+    "sceneType": 7,
+    "maxWave": 31,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        21,
+        28,
+        36,
+        39,
+        61,
+        66,
+        106,
+        108,
+        109,
+        111
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 23,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 3,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 4,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 5,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 5,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 6,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 6,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 7,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 7,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 7,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 7,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 7,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 7,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 8,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 8,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 8,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 8,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 8,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 8,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 9,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 9,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 9,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 9,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 9,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 23,
+            "theColumn": 9,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        22,
+        22,
+        24,
+        24,
+        25,
+        25,
+        25,
+        3,
+        18,
+        18,
+        18,
+        11
+    ],
+    "convay": true,
+    "convayTimer": 5,
+    "gloveCD": 0.0,
+    "nextWaveInterval": 20,
+    "firstWaveCountdown": 45,
+    "theSun": 10086,
+    "zombieHealthMultiplier": 1,
+    "zombieSpeedAdder": 0,
+    "tips": "The Glove has no CD in this level. Use it effectively! The zombies will take longer to come in this level,\nuse the time well to prepare!  <i>Look at the night... ground filled with stars!</i>\n Sparkwood can ignite most star projectiles that pass through. Place it directly to the right of a Starblover for better results!\nPlease cherish every unique little star on your lawn……"
+}

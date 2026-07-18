@@ -1,0 +1,96 @@
+﻿{
+    "level": 1179,
+    "sceneType": 2,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        1,
+        2,
+        4,
+        9,
+        21,
+        35,
+        48,
+        106,
+        76
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 2,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        1179,
+        1179,
+        1,
+        31,
+        12,
+        1145
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 10.0,
+    "tips": "    Pepper Popper flies away 1s after appearance.\nHint: It deals 15 times the damage to Nian Zombies.\nYou can also glove a Pepper Popper before it flies off.",
+    "theSun": 300,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 20.0,
+    "firstWaveCountdown": 15.0
+}

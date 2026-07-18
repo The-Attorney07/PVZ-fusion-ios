@@ -1,0 +1,517 @@
+﻿{
+    "level": 1230,
+    "sceneType": 10,
+    "maxWave": 15,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        9,
+        33,
+        106,
+        108,
+        109
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 27,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1157,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1230,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 5,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 6,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 7,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 8,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1130,
+            "theColumn": 9,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 29,
+            "theColumn": 9,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1157,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1230,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 7,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 8,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1130,
+            "theColumn": 9,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 29,
+            "theColumn": 9,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 7,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 7,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 8,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 8,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 9,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 9,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 7,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 7,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 8,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 8,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 9,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 11,
+            "theColumn": 9,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1157,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1230,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 7,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 8,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1130,
+            "theColumn": 9,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 29,
+            "theColumn": 9,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1157,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1230,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 5,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 6,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 7,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 8,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1130,
+            "theColumn": 9,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 29,
+            "theColumn": 9,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        1230,
+        1102,
+        1154,
+        1157,
+        1176
+    ],
+    "convay": true,
+    "convayTimer": 5.0,
+    "gloveCD": 60.0,
+    "tips": "Hypno-shroom + Garlic\nThe Glove has significantly longer CD in this level!\nTry redirecting hypnotized zombies by letting them walk into Hypno Garlic!",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 20.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

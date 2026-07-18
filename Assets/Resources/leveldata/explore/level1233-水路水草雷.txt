@@ -1,0 +1,102 @@
+﻿{
+    "level": 1233,
+    "sceneType": 21,
+    "maxWave": 10,
+    "zombiesToAppear": [
+        0,
+        14,
+        17,
+        39,
+        52
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1077,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1077,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1077,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1077,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1077,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1077,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1077,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1077,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 15,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 4,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1233,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 4,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 15,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1232,
+            "theColumn": 6,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        1232,
+        15,
+        15,
+        15,
+        15,
+        4,
+        4,
+        4,
+        4,
+        1040,
+        254
+    ],
+    "theSun": 300,
+    "convay": false,
+    "convayTimer": 202510261323,
+    "gloveCD": 0.0,
+    "tips": "\t\t\t\t Place [Potato Mine] on a [Tangle Kelp] for [Kelp Mine] →                         ← This is [Kelp Mine]\n\n\n\n\n\n\n\n\t\t\t\t Place [Tangle Kelp] on a [Potato Mine] for [Tangle Mine] →                        ← This is [Tangle Mine]\n   \n\n\nThe Glove has no CD in this level. Use it to your heart's content!\n [Kelp Mine] drowns a zombie in a water lane and deals extra AoE damage!\n[Tangle Mine] suffocates a land zombie!\nCombine these two to resist the zombies!\n\n\n\n\n\n\n\n\n\n\n\n\n"
+}

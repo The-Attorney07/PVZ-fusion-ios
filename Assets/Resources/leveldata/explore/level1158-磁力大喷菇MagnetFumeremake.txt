@@ -1,0 +1,104 @@
+﻿{
+    "level": 1158,
+    "sceneType": 7,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        9,
+        21,
+        106,
+        108,
+        109,
+        101,
+        50,
+        52,
+        114,
+        118
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1154,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1149,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1149,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1159,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1159,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1160,
+            "theColumn": 5,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1160,
+            "theColumn": 5,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1158,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1158,
+            "theColumn": 5,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        1154
+    ],
+    "convay": false,
+    "convayTimer": 50,
+    "gloveCD": 10,
+    "nextWaveInterval": 20.0,
+    "tips": "Fume-shrooms like to wear hats too!",
+    "theSun": 150,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "firstWaveCountdown": 10.0
+}

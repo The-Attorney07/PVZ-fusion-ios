@@ -1,0 +1,334 @@
+﻿{
+    "infos": [
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nIntegration",
+            "introduce": "For each Vitalis modifier, plants gain {value}% damage reduction and the Blessing effect is activated.",
+            "value": 3
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nHealth Boost",
+            "introduce": "Plants gain {value} points of shield on appearance.",
+            "value": 500
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nFortitude",
+            "introduce": "Plants with shields gain {value}% damage reduction.",
+            "value": 20
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nResilience",
+            "introduce": "Plants gain {value} points of shield when damaged.",
+            "value": 10
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nVigilance",
+            "introduce": "Plants gain {value} points of shield at the start of a level.",
+            "value": 500
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nHardened Shell",
+            "introduce": "Defensive plants are now immune to crush.",
+            "value": 0
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nSolidarity",
+            "introduce": "When a plant gains a shield, other plants in a 3×3 area gain a {value}% shield.",
+            "value": 10
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nProtection",
+            "introduce": "When a plant is healed, it gains a shield equal to {value}% of the healing amount.",
+            "value": 50
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nOverflow",
+            "introduce": "Healing to plants is no longer limited by their max HP.",
+            "value": 0
+        },
+        {
+            "name": "生存<color=#794c22>Vitalis:</color>\nShield of Gaia",
+            "introduce": "The plant with the highest shield is invincible (immune to damage and crush).",
+            "value": 0
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nIntegration",
+            "introduce": "For each Glacies modifier, the slowing factor from Chill increases by {value}% and the Blizzard effect is activated.",
+            "value": 3
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nEmbrittlement",
+            "introduce": "Frozen zombies take {value}% increased damage.",
+            "value": 100
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nArctic Wind",
+            "introduce": "Cryo-system plants deal {value}% more damage.",
+            "value": 200
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nDeep Freeze",
+            "introduce": "Freeze duration is extended by {value}%.",
+            "value": 50
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nGlacial Heart",
+            "introduce": "When a plant dies, it freezes nearby zombies for 1s.",
+            "value": 0
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nIcy Torment",
+            "introduce": "After being frozen, zombies take {value}% increased damage from the next hit.",
+            "value": 300
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nSprawling Winter",
+            "introduce": "When a zombie is frozen, nearby zombies are inflicted with Chill.",
+            "value": 0
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nCold Snap",
+            "introduce": "Zombies without armor have a {value}% chance to be inflicted with Chill when damaged.",
+            "value": 80
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nShatter",
+            "introduce": "Frozen zombies take {value} damage when they thaw.",
+            "value": 500
+        },
+        {
+            "name": "寒冰<color=#257ca3>Glacies:</color>\nPermafrost",
+            "introduce": "Zombies' maximum Cryo Value is always {value}.",
+            "value": 100
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nIntegration",
+            "introduce": "For each Hypnos modifier, the max HP and damage of hypnotized zombies increase by {value}% and the Turnabout effect is activated.",
+            "value": 30
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nCountersense",
+            "introduce": "Hypnotized zombies deal {value}% more damage when biting zombies of the same type.",
+            "value": 300
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nEchoing Charm",
+            "introduce": "Hypnotized zombies have a {value}% chance to hypnotize their target when biting.",
+            "value": 10
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nFortified Flesh",
+            "introduce": "Zombies gain {value}% bonus HP when hypnotized.",
+            "value": 100
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nEnfeebling Bite",
+            "introduce": "Zombies bitten by hypnotized zombies take {value}% increased damage.",
+            "value": 50
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nSolid Skin",
+            "introduce": "Hypnotized zombies are immune to crush.",
+            "value": 0
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nResurrection",
+            "introduce": "When a zombie dies, it has a {value}% chance to revive hypnotized.",
+            "value": 10
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nReinforcement",
+            "introduce": "Every {value} seconds, a column of hypnotized Mystery-box Zombies is summoned.",
+            "value": 20
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nBulky Body",
+            "introduce": "Hypnotized zombies deal {value}% increased crushing damage.",
+            "value": 200
+        },
+        {
+            "name": "魅惑<color=#A64C79>Hypnos:</color>\nFinal Resonance",
+            "introduce": "When a hypnotized zombie dies, it has a {value}% chance to hypnotize nearby zombies of the same type.",
+            "value": 30
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nIntegration",
+            "introduce": "For each Ignis modifier, plants attack gain {value}% attack damage and the Fireball effect is activated.",
+            "value": 10
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nConflagration",
+            "introduce": "Enflamed zombies deal {value}% more explosive damage on death.",
+            "value": 100
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nInfernal Heat",
+            "introduce": "Enflamed damage bonus increased by {value}%.",
+            "value": 50
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nIncendiary Explosion",
+            "introduce": "Cherry explosions now inflict Enflamed.",
+            "value": 0
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nMeltdown",
+            "introduce": "Zombies take {value} damage when their Frozen state is removed by fire effects.",
+            "value": 500
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nCombustion",
+            "introduce": "Enflamed zombies release additional Jalapeno effect upon death.",
+            "value": 0
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nBlaze Bath",
+            "introduce": "Jalapeno effects heal plants in the same lane for {value} HP.",
+            "value": 50
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nFrigid Fire",
+            "introduce": "Jalapeno effects have a {value}% chance to Freeze the surviving zombies.",
+            "value": 50
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nCursed Flame",
+            "introduce": "Zombies when cremated lower the max HP of all zombies by {value}%.",
+            "value": 1
+        },
+        {
+            "name": "烈焰<color=#AA0022>Ignis:</color>\nSolar Eruption",
+            "introduce": "Gain 25 Sun every {value} seconds.",
+            "value": 10
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nDexterity",
+            "introduce": "Increases Gloves recharge speed by {value}%.",
+            "value": 50
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nWeapon Proficiency",
+            "introduce": "Increases Mallet recharge speed by {value}%.",
+            "value": 50
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nQuick Supply",
+            "introduce": "Increases Seed Packet recharge speed by {value}%.",
+            "value": 50
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nDiscount",
+            "introduce": "Reduces Seed Packet cost by {value}.",
+            "value": 15
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nCompact Planting",
+            "introduce": "Increases the Max number of Plants by {value}.",
+            "value": 30
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nAdvanced Planting",
+            "introduce": "After 5 levels, increases the Max number of Advanced Fusions by {value} every level.",
+            "value": 2
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nUltimate Planting",
+            "introduce": "After 10 levels, increases the Max number of Odyssey Fusions by {value} every level.",
+            "value": 1
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nSwiftness",
+            "introduce": "Increases Plant Attack Speed by {value}%.",
+            "value": 30
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nStrength",
+            "introduce": "Increases Plant Attack Damage by {value}%.",
+            "value": 50
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nPrecision",
+            "introduce": "Increases Plant Crit Chance by {value}%.",
+            "value": 80
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nCrit Power",
+            "introduce": "Increases Plant Crit Damage by {value}%.",
+            "value": 200
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nResourcefulness",
+            "introduce": "Modifier Reroll Times +{value}.",
+            "value": 2
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nOpportunity",
+            "introduce": "Modifier Reroll Times -{value}, but you can pick 1 more on odd-numbered levels.",
+            "value": 3
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nFortune",
+            "introduce": "Randomly receive 2 Modifiers you do not already own.",
+            "value": 0
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nStasis",
+            "introduce": "Hold the Slow Mode button to pick it up, allowing you to hit zombies and put them into Stasis.",
+            "value": 0
+        },
+        {
+            "name": "通用<color=#FF6700>Generalis:</color>\nUpgrade",
+            "introduce": "Click on a plant while holding it with the Glove to upgrade it.",
+            "value": 0
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nIntegration",
+            "introduce": "For each Toxicus modifier, zombies take {value}% more damage and the Corruption effect is activated.",
+            "value": 10
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nCorrosion",
+            "introduce": "For each stack of Poison on a zombie, the damage it takes increases by {value}%.",
+            "value": 5
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nIntense Venom",
+            "introduce": "Increases Poison damage dealt to zombies by {value}%.",
+            "value": 200
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nTransfusion",
+            "introduce": "For every 1 point of poison damage dealt to zombies, heal the plant with the lowest HP percentage by 1 HP.",
+            "value": 0
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nConfusion",
+            "introduce": "Poisoned zombies have a {value}% chance to target themselves when biting.",
+            "value": 50
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nDisorientation",
+            "introduce": "Zombies changing lanes are immediately Poisoned and gain 5 Poison points.",
+            "value": 0
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nNausea",
+            "introduce": "Poisoned zombies take {value} damage when changing lanes.",
+            "value": 500
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nLethal Plague",
+            "introduce": "Zombies lose {value}% of their max HP per second after 10s of being Poisoned.",
+            "value": 3
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nOverdose",
+            "introduce": "Increases the max Poison point stacks on zombies by {value}.",
+            "value": 30
+        },
+        {
+            "name": "蒜毒<color=#4f9c1f>Toxicus:</color>\nRapid Poison",
+            "introduce": "Any attack that applies Poison point inflicts Poisoned.",
+            "value": 0
+        }
+    ]
+}

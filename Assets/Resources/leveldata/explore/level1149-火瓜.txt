@@ -1,0 +1,152 @@
+﻿{
+    "level": 1149,
+    "sceneType": 4,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        106,
+        111,
+        59,
+        22,
+        4,
+        66,
+        2,
+        114,
+        34
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1149,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1149,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1133,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1133,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1128,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1128,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1133,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1133,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1131,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1131,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1111,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 26,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1111,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 26,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 32,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 32,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1125,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1314,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1125,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1314,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1131,
+            "theColumn": 5,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        1,
+        27,
+        26,
+        28,
+        32,
+        30,
+        25
+    ],
+    "convay": false,
+    "convayTimer": 0,
+    "gloveCD": 3,
+    "tips": "Summer Melon inflicts Enflamed on a large area.\nIt's usually the most important source for Enflamed in many strats.\nPair it with the high damage outputs of Metal-pults and Salad-pults to dish out unfair amounts of damage.",
+    "theSun": 500
+}

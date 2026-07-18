@@ -1,0 +1,134 @@
+﻿{
+    "level": 1308,
+    "sceneType": 7,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        21,
+        52,
+        64
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1122,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1307,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1307,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1170,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1170,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1170,
+            "theColumn": 3,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        1073,
+        1073,
+        1173,
+        1,
+        1,
+        10,
+        10,
+        1170,
+        1170,
+        1170,
+        254
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 5.0,
+    "tips": "Solar Flare deals 1800 damage to all plants in its lane but the plants have a chance to survive at 1 HP.\nIt produces 50 Sun and deals 500 more damage for every plant burned,\nand produces 25 Sun for every zombie hit. The Glove in this level has half the CD.\nBlast the Sunflowers with Pyro Cannon and amass huge amounts of Sun costlessly\nwith Spicicle's damage absorption and keep the Solarfruits running!",
+    "theSun": 300,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 15.0,
+    "firstWaveCountdown": 15.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

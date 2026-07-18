@@ -1,0 +1,175 @@
+﻿{
+    "level": 1307,
+    "sceneType": 29,
+    "maxWave": 31,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        6,
+        9,
+        10,
+        64,
+        59,
+        35,
+        36,
+        124
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1307,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1307,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1307,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1307,
+            "theColumn": 8,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1307,
+            "theColumn": 8,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1307,
+            "theColumn": 6,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 6,
+            "theRow": 6
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 3,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 9,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1089,
+            "theColumn": 9,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 6,
+            "theRow": 6
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 3,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 9,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1084,
+            "theColumn": 9,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1122,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1136,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1188,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1188,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1188,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1188,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1123,
+            "theColumn": 2,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1002,
+        1173,
+        1170,
+        1170,
+        232,
+        232
+    ],
+    "convay": false,
+    "convayTimer": 5,
+    "gloveCD": 5,
+    "nextWaveInterval": 20,
+    "firstWaveCountdown": 25,
+    "theSun": 1437,
+    "tips": "Solar Storm!\nN.B.: The Glove has half the CD in this level!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nProduce copious amounts of Sun to WIN!\nTip: Fit Solarfruits with <u>Starry Pumpkins</u> to enable auto-attack!\nRecommended plants: Solar Flare, Sundae-shroom, Lumo-shroom, Golden Sunflower\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+}

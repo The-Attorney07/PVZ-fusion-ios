@@ -1,0 +1,171 @@
+﻿{
+    "level": 1194,
+    "sceneType": 7,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        4,
+        5,
+        8,
+        9,
+        21,
+        33,
+        35,
+        38
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1194,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1042,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1042,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1042,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1042,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1042,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1042,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1200,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1200,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 6,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        9,
+        1042,
+        24,
+        1199,
+        1275,
+        1044
+    ],
+    "convay": false,
+    "convayTimer": 5,
+    "gloveCD": 0.0,
+    "theSun": 225,
+    "tips": "N.B.: The Glove has NO CD in this level!\n\n\n\n\n\n\n\n\n\n\n\n\nTip: Doom Pea and Frenzy-shroom have great synergy!\nThis coupled with Doomwood can dish out ridiculous amounts of damage.\nDoom Peas also ignore Type 2 (handheld) armor!\nBonus Points for completing the level without planting extra Sun producers!\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+}

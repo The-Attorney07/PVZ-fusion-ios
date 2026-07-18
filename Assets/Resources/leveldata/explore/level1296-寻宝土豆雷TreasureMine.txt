@@ -1,0 +1,30 @@
+﻿{
+    "level": 1296,
+    "sceneType": 28,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        105
+    ],
+    "prePlant": [],
+    "usePlant": [
+        1296,
+        1296,
+        1296,
+        1296,
+        1296,
+        1296,
+        1296,
+        229,
+        256,
+        1040
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 0.0,
+    "tips": "\tMarigold Mine digs for treasure every 30s with a chance to turn up resources, plants and less frequently zombies.\nWhen on a treasure tile, he digs every 20s and the chance to find zombies is reduced to 0.\nTip: They still explode on death, so you glove one and throw him at the zombies in an emergency.",
+    "theSun": 500,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 20.0
+}

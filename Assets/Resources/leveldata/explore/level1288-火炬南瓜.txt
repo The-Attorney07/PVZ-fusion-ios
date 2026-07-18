@@ -1,0 +1,146 @@
+﻿{
+    "level": 1288,
+    "sceneType": 0,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        35,
+        36,
+        69,
+        72,
+        21
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 28,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 28,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1120,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 256,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1287,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1287,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1287,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1287,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1287,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1287,
+            "theColumn": 4,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1030,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1030,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1030,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1030,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1030,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1318,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1288,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1288,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1288,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1288,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1288,
+            "theColumn": 3,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        18,
+        18,
+        1030,
+        1030
+    ],
+    "convay": true,
+    "convayTimer": 5.5,
+    "gloveCD": 5,
+    "firstWaveCountdown": 20,
+    "tips": "N.B.:<u>The Glove has half the CD in this level.</u>\nIf you got fire please prioritize fusing regular Gatling Peas to ensure supply for Pumpkin Brazier and Pumpkin Pod.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Song of Fire and Ice\nYou can make a fire build or an ice build depending on what cannon you get initially.\nPumpkin Brazier produces a Roasted Pumpkin after igniting 50 projectiles.\nIce Pots can transform Roasted Pumpkins back into regular Pumpkins.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+}

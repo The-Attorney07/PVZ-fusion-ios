@@ -1,0 +1,48 @@
+﻿{
+    "level": 1364,
+    "sceneType": 0,
+    "maxWave": 18,
+    "zombiesToAppear": [
+        66,
+        108,
+        114,
+        118,
+        21,
+        64,
+        52,
+        38,
+        61,
+        68
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1364,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1364,
+            "theColumn": 2,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        11,
+        1364,
+        4,
+        1364,
+        5,
+        3
+    ],
+    "convay": true,
+    "convayTimer": 5.0,
+    "gloveCD": 0.0,
+    "tips": "When Crater-tot explodes, it also triggers a Doom-shroom effect that leaves a crater,\nthen throws potato chunks onto 5 empty tiles.\nIf the ingredient Potato Mine is already armed, the resulting Crater-tot also starts out armed.",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 1.0,
+    "nextWaveInterval": 10.0,
+    "firstWaveCountdown": 10.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

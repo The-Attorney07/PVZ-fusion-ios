@@ -1,0 +1,128 @@
+﻿{
+    "level": 1351,
+    "sceneType": 0,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        5,
+        16,
+        30,
+        120,
+        108,
+        101,
+        100,
+        45
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1188,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1188,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 31,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1184,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1324,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1188,
+            "theColumn": 0,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        232,
+        232,
+        232,
+        1351,
+        1351,
+        1351,
+        1351,
+        1351,
+        1351,
+        1351,
+        1351
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 5.0,
+    "tips": "Me haz konfidens! Upon landing or dying,\nSolar Squash consumes Sun to remain on the tile of the landing spot unless the tile is occupied.\nIf it's unable to revive or is shoveled, it returns 50 Sun.",
+    "theSun": 3000,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 10.0,
+    "firstWaveCountdown": 0.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

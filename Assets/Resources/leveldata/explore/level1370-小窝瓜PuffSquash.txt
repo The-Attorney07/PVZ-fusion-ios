@@ -1,0 +1,42 @@
+﻿{
+    "level": 1370,
+    "sceneType": 1,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        45,
+        52,
+        28,
+        61,
+        66,
+        77,
+        118
+    ],
+    "prePlant": [],
+    "usePlant": [
+        6,
+        6,
+        1,
+        1255,
+        1349,
+        24,
+        13,
+        13,
+        248
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 5.0,
+    "tips": "I'm tiny and cutesy!\nSquishes target zombies 1 tile both in front and behind, dealing 300 damage each attack.\nThey are vulnerable to zombies, so protect them with damage absorbing plants!",
+    "theSun": 300,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 0.0,
+    "firstWaveCountdown": 5.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

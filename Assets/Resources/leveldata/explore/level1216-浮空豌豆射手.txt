@@ -1,0 +1,162 @@
+﻿{
+    "level": 1216,
+    "sceneType": 3,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        4,
+        5,
+        11,
+        12,
+        13,
+        16,
+        19
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 0,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 0,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 0,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 0,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1055,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1055,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1334,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1334,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1216,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1294,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1294,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        1042,
+        1042,
+        9,
+        11,
+        19,
+        18
+    ],
+    "convay": false,
+    "convayTimer": 5,
+    "gloveCD": 10,
+    "theSun": 300,
+    "firstWaveCountdown": 20,
+    "tips": "Aaaand the Peashooter took off.\nTip: Pea Drone syncs its the attack speed with that of the plant below it.\nPea Drone misses Ducky Tube Zombies due to sprite offsets. Use Torchthree to reset projectile position.\nFrenzy-shroom attacks very fast but is slow to set up. Make use of Torchthree/Boomwood to cover for the other lanes!"
+}

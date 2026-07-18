@@ -1,0 +1,72 @@
+﻿{
+    "level": 1267,
+    "sceneType": 7,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        1,
+        6,
+        124,
+        64,
+        5,
+        35,
+        10,
+        3,
+        32,
+        33
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1268,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1205,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1052,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1268,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1205,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1052,
+            "theColumn": 4,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        0,
+        0,
+        16,
+        16,
+        1053,
+        1176,
+        1267,
+        1268,
+        1205,
+        1268,
+        1205
+    ],
+    "convay": true,
+    "convayTimer": 5.5,
+    "gloveCD": 5.0,
+    "tips": "Tip: Click on the Hypno Repeater after 15s to upgrade it to Split Hypno.\nZombies killed with Hypno Peas will be transformed into Hypno Pea Zombies!",
+    "theSun": 0,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 20.0
+}

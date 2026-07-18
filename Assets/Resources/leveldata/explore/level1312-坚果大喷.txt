@@ -1,0 +1,32 @@
+﻿{
+    "level": 1312,
+    "sceneType": 1,
+    "maxWave": 11,
+    "zombiesToAppear": [
+        0,
+        1,
+        5,
+        8,
+        62,
+        68,
+        102
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1312,
+            "theColumn": 0,
+            "theRow": 2
+        }
+    ],
+    "usePlant": [
+        1021,
+        1021,
+        1021,
+        1021,
+        239
+    ],
+    "convay": true,
+    "convayTimer": 5.5,
+    "gloveCD": 0,
+    "tips": "<i>Feast of Nuts</i>\nTip: Wallop-shroom uses nearby Nut-shrooms as projectiles for huge damage.\nDamage is dependent on Nut-shrooms' HP and ignores Type 2 armor."
+}

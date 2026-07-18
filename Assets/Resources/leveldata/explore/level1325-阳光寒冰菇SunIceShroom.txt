@@ -1,0 +1,69 @@
+﻿{
+    "level": 1325,
+    "sceneType": 1,
+    "maxWave": 35,
+    "zombiesToAppear": [
+        10,
+        21,
+        52,
+        64,
+        0,
+        2,
+        8,
+        4
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 3,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1027,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1027,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 3,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1027,
+            "theColumn": 4,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        3,
+        1027,
+        1254,
+        1254,
+        1254,
+        1254
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 10.0,
+    "tips": "Sundae-shroom produces Sun 3 times before disappearing.\nThe first 2 times it chills all zombies and the last time freezes all zombies.\nIt produces an extra 15 Sun for every frozen zombie present when it produces Sun, signaled by a glowing effect.\nTip: The chill effect on Sun production can also charge Snow plants and heal Frost Tall-nuts.\n",
+    "theSun": 300,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 5.0,
+    "firstWaveCountdown": 20.0
+}

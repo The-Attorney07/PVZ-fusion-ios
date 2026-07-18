@@ -1,0 +1,94 @@
+﻿{
+    "level": 1250,
+    "sceneType": 0,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        0,
+        2,
+        3,
+        59,
+        64,
+        68,
+        28,
+        58
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1250,
+            "theColumn": 7,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1250,
+            "theColumn": 7,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1250,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1063,
+            "theColumn": 8,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1063,
+            "theColumn": 8,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1063,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1264,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1264,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1264,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1264,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1264,
+            "theColumn": 4,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        13,
+        17,
+        254,
+        254,
+        1276
+    ],
+    "convay": false,
+    "convayTimer": 0,
+    "gloveCD": 3,
+    "tips": "Chicken Jockeys can quickly tear through your defense!\nPerhaps the jumping Squash-nuts can diverge the zombies into 2 groups?\nSeparate the fast-moving and the slow-moving Zombies!\nMake good use of Breeze Blovers to maximize Squash-nuts' potential!",
+    "theSun": 500
+}

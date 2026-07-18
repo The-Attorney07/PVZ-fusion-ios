@@ -1,0 +1,188 @@
+﻿{
+    "level": 1340,
+    "sceneType": 21,
+    "maxWave": 11,
+    "zombiesToAppear": [
+        0,
+        2,
+        5,
+        8,
+        17,
+        52,
+        100,
+        103,
+        14,
+        27,
+        59,
+        104,
+        28,
+        4,
+        3,
+        101,
+        22
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 5,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1339,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1339,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1339,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1339,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1339,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1339,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 254,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 1,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 4,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1340,
+            "theColumn": 5,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        254,
+        254,
+        1233,
+        1340,
+        1340,
+        1340,
+        1340,
+        1339,
+        1339,
+        1339,
+        1339
+    ],
+    "convay": true,
+    "convayTimer": 6.0,
+    "gloveCD": 0.0,
+    "tips": "Wait for your Mines to grow for bigger explosion radius!\nThe Glove has no CD in this level.\n\n\n\n\n<size=20>These Mines are amphibious and start out armed.\nThey grow every 15s, twice, each growth gaining more damage and bigger range.\nDid you know? Potato Mines ignore Type 2 (Handheld) armor.</size>\n\n\n\n\n\n",
+    "theSun": 500,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 20.0,
+    "firstWaveCountdown": 30.0
+}

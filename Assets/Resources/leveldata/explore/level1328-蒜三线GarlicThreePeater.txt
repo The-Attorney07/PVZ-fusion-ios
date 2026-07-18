@@ -1,0 +1,70 @@
+﻿{
+    "level": 1328,
+    "sceneType": 2,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        17,
+        19,
+        32,
+        64,
+        109,
+        111
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 29,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 14,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 14,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 29,
+            "theColumn": 0,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1119,
+        1117,
+        3,
+        3,
+        1027,
+        254
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 6.0,
+    "tips": "Stench-spreader's projectiles create Toxic Clounds on hitting a Poisoned zombie.\n\tThe Toxic Cloud keeps inflicting Poison points on zombies but there can only be 1 active in each lane.",
+    "theSun": 500,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 0.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 10.0
+}

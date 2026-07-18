@@ -1,0 +1,178 @@
+﻿{
+    "level": 1275,
+    "sceneType": 3,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        2,
+        5,
+        8,
+        17,
+        24,
+        25,
+        26,
+        14,
+        59,
+        103,
+        9,
+        111,
+        76,
+        22
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1347,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1091,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1341,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1066,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 19,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 19,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1066,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 19,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 19,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 12,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1341,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 2,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1371,
+            "theColumn": 3,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1199,
+            "theColumn": 4,
+            "theRow": 5
+        }
+    ],
+    "usePlant": [
+        22,
+        22,
+        24,
+        24,
+        24,
+        24,
+        1077,
+        1077,
+        1077,
+        1199,
+        1347
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 10.0,
+    "tips": "<size=17>Fallout Blover<u>Deals 180 damage very second and lasts for 10s</u>\n<u>It also deals double the damage to Irradiated zombies.</u>\nCount on Fallout Blover to cover your water lanes!</size=17>\nHint: Blacklight Plantern charges Doomwoods.",
+    "theSun": 500,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 1.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 15.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

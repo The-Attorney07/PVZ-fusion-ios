@@ -1,0 +1,41 @@
+﻿{
+    "level": 1297,
+    "sceneType": 21,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        9,
+        10,
+        20,
+        22,
+        33,
+        40,
+        59,
+        122
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 12,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1067,
+            "theColumn": 0,
+            "theRow": 0
+        }
+    ],
+    "usePlant": [
+        10,
+        10,
+        12,
+        19,
+        19,
+        254,
+        1297,
+        1302
+    ],
+    "convay": true,
+    "convayTimer": 6.0,
+    "gloveCD": 10.0,
+    "tips": "Feed Sea-shrooms to Swell-shrooms to freeze a 3×3 area!\nFrost Cattails prioritize frozen zombies."
+}

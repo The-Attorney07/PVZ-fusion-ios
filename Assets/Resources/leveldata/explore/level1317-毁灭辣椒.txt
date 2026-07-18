@@ -1,0 +1,283 @@
+﻿{
+    "level": 1317,
+    "sceneType": 0,
+    "maxWave": 15,
+    "zombiesToAppear": [
+        21,
+        36,
+        38,
+        39,
+        64,
+        73,
+        109,
+        121,
+        125
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 233,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 1,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 2,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 5,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 6,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 7,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 8,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 9,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 1,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 5,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 7,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 8,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 9,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 1,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 2,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1317,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 5,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 6,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 7,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 8,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 9,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 2,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 5,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 6,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 7,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 8,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 9,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 1,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 2,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 5,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 7,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 8,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 233,
+            "theColumn": 9,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1058,
+        1058,
+        1317,
+        1317,
+        1317,
+        1317,
+        6
+    ],
+    "convay": true,
+    "convayTimer": 6.0,
+    "gloveCD": 0.0,
+    "tips": "M.A.D. also destroys plants to trigger Doom explosions at their positions with a chance to return seed packets.\nStacked Puff-shrooms can only trigger one explosion\nbut the seed packet(s) dropped by any one of them can be used 3 times.",
+    "nextWaveInterval": 15.0,
+    "firstWaveCountdown": 5.0
+}

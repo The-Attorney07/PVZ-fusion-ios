@@ -1,0 +1,91 @@
+﻿{
+    "level": 1190,
+    "sceneType": 6,
+    "maxWave": 20,
+    "zombiesToAppear": [
+        2,
+        3,
+        33,
+        102,
+        104,
+        106,
+        114,
+        118,
+        15,
+        5,
+        58,
+        59,
+        66
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1015,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1190,
+            "theColumn": 6,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1009,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1009,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1009,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 4,
+            "theColumn": 1,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1009,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1009,
+            "theColumn": 0,
+            "theRow": 5
+        },
+        {
+            "thePlantType": 1015,
+            "theColumn": 6,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1190,
+            "theColumn": 6,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1,
+        5,
+        1007,
+        1240,
+        1162,
+        1163,
+        1232
+    ],
+    "convay": false,
+    "convayTimer": 0,
+    "gloveCD": 2.5,
+    "tips": "\n   Recommended for the front lines →\n\n\n\n\n\n\n← Try fusing a Solar-mine as a Sun producer!               .\n\n\n\n\nDon't underestimate Potato Mine fusions!\nWhen there's a shortage of Potatoes, don't forget Explode-o-tato and Chip Mine!\nUmbrella Rind could interfere with the Potatoes' synergy if you bring it!\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "theSun": 600
+}

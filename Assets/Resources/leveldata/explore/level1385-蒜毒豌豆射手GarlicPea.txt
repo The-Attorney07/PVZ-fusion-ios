@@ -1,0 +1,60 @@
+﻿{
+    "level": 1385,
+    "sceneType": 0,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        9,
+        22,
+        23,
+        52,
+        64,
+        103,
+        80,
+        61,
+        21
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1386,
+            "theColumn": 2,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1033,
+            "theColumn": 0,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1386,
+            "theColumn": 2,
+            "theRow": 3
+        }
+    ],
+    "usePlant": [
+        1386,
+        1386,
+        1117,
+        3
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 10.0,
+    "tips": "Poison Pea projectiles apply 1 Poison point on hit and create a Poison Cloud if the zombie is already poisoned.\nPoison cloud deals more damage the more Poison Peas you have in a lane.\nAfter 15s, click on Poison Repeater and Split Poison for automatic upgrade.",
+    "theSun": 500,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 1.0,
+    "nextWaveInterval": 0.0,
+    "firstWaveCountdown": 0.0,
+    "levelType": 0,
+    "levelNumber": 0
+}

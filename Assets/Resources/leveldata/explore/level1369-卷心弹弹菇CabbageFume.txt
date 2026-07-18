@@ -1,0 +1,132 @@
+﻿{
+    "level": 1369,
+    "sceneType": 4,
+    "maxWave": 25,
+    "zombiesToAppear": [
+        0,
+        21,
+        4,
+        2,
+        103,
+        106,
+        52,
+        59,
+        38,
+        15,
+        109
+    ],
+    "prePlant": [
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 1369,
+            "theColumn": 4,
+            "theRow": 0
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 1
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 1369,
+            "theColumn": 4,
+            "theRow": 2
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 3
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1,
+            "theColumn": 0,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 3,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 27,
+            "theColumn": 4,
+            "theRow": 4
+        },
+        {
+            "thePlantType": 1369,
+            "theColumn": 4,
+            "theRow": 4
+        }
+    ],
+    "usePlant": [
+        1369,
+        28,
+        32,
+        3
+    ],
+    "convay": false,
+    "convayTimer": 0.0,
+    "gloveCD": 10.0,
+    "tips": "Rebound-shroom can continuously bounce a lobbed projectile back and forth.\nPlant some heavy-hitting catapults behind to maximize the damage potential!\n(Unrelated to this level, but Orca-shroom counts too)",
+    "theSun": 500,
+    "zombieHealthMultiplier": 0.0,
+    "zombieSpeedAdder": 1.0,
+    "nextWaveInterval": 30.0,
+    "firstWaveCountdown": 15.0,
+    "levelType": 0,
+    "levelNumber": 0
+}
